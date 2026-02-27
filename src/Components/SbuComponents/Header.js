@@ -31,9 +31,9 @@ function Header() {
                     <Button className={auth ? 'bg-danger' : 'bg-info'} onClick={Auth}>
                         {auth ? 'Log Out' : 'Log In'}
                     </Button>
-                </div >
-            </div >
-        </header >
+                </div>
+            </div>
+        </header>
     );
 }
 
