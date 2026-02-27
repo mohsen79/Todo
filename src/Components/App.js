@@ -21,8 +21,7 @@ function App() {
           </Suspense>
         }
       >
-        <Route path="/test" element={<h2>hi</h2>} />
-        <Route path="" element=<h2>this is default page</h2> />
+        <Route path="" element={<h2>this is default page</h2>} />
         <Route path="projects" element={<h2>this is projects page</h2>} />
         <Route path="employees" element={<h2>this is employees page</h2>} />
       </Route>
