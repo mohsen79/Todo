@@ -9,6 +9,10 @@ import SingleTodo from "./SbuComponents/SingleTodo";
 
 const AboutUs = lazy(() => import("./SbuComponents/AboutUs"));
 
+/**
+ * Define the application's client-side routing structure and map paths to their components.
+ * @returns {JSX.Element} The top-level <Routes> element containing the app's route configuration.
+ */
 function App() {
   return (
     <Routes>
@@ -21,8 +25,7 @@ function App() {
           </Suspense>
         }
       >
-        <Route path="/test" element={<h2>hi</h2>} />
-        <Route path="" element=<h2>this is default page</h2> />
+        <Route path="" element={<h2>this is default page</h2>} />
         <Route path="projects" element={<h2>this is projects page</h2>} />
         <Route path="employees" element={<h2>this is employees page</h2>} />
       </Route>
